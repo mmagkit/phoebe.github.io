@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" /> 
+  <title>My CS Journey - Skills</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header role="banner">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">🚀</div> 
+        <a href="index.html" aria-label="MY BSCS JOURNEY">MY BSCS JOURNEY</a>
+      </div>
+      <button class="menu-btn" aria-controls="primary-nav" aria-expanded="false">☰ Menu</button>
+      <nav aria-label="Primary">
+        <div id="primary-nav" class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="subjects.html">Subjects</a>
+          <a href="about.html">About</a>
+          <a href="skills.html" aria-current="page">Skills</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1" class="container">
+    <section class="hero card">
+      <div class="space-y">
+        <h1>🚀 My Skills</h1>
+        <p class="muted">Here are the technical and personal skills I've developed as part of my CS journey.</p>
+        <div class="progress-bar">
+          <div class="progress-fill progress-70"></div> 
+        </div>
+        <p class="muted">Skills Mastery: 70% (Keep leveling up!)</p>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card skill-card">
+        <h3>💻 Programming</h3>
+        <p>Practicing more in HTML, CSS, Java, and VB.NET. Currently learning JavaScript and Python.</p>
+      </article>
+
+      <article class="card skill-card">
+        <h3>🎨 Design</h3>
+        <p>Experience in UI/UX wireframing, branding, and social media graphics using Figma and Adobe tools.</p>
+      </article>
+
+      <article class="card skill-card">
+        <h3>📊 Problem Solving</h3>
+        <p>Strong logical thinking, algorithm design, and debugging skills.</p>
+      </article>
+
+      <article class="card skill-card">
+        <h3>🤝 Soft Skills</h3>
+        <p>Collaboration, adaptability, and communication skills gained through group projects.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="footer-inner">
+      <p>© 2025 My CS Journey • Built with HCI principles • 
+        <a href="#main" class="btn back-to-top">Back to top ↑</a>
+      </p>
+    </div>
+  </footer>
+
+  <button class="floating-btn" onclick="alert('Want to collaborate on a project?')">💬</button>
+
+  <script src="script.js"></script>
+  <script>
+   
+    window.addEventListener('load', () => {
+      const skillCards = document.querySelectorAll('.skill-card');
+      skillCards.forEach((card, index) => {
+        card.style.animationDelay = `${index * 0.15}s`;
+        card.style.animation = 'fadeInUp 0.6s ease forwards';
+      });
+    });
+  </script>
+</body>
+</html>

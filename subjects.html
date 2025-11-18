@@ -1,0 +1,222 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" /> 
+  <title>My Subjects - MY BSCS JOURNEY</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header role="banner">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">📚</div> 
+        <a href="index.html" aria-label="MY BSCS JOURNEY">MY BSCS JOURNEY</a>
+      </div>
+      <button class="menu-btn" aria-controls="primary-nav" aria-expanded="false">☰ Menu</button>
+      <nav aria-label="Primary">
+        <div id="primary-nav" class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="subjects.html" aria-current="page">Subjects</a>
+          <a href="about.html">About</a>
+          <a href="skills.html">Skills</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1" class="container">
+
+    <section class="hero card">
+      <div class="space-y">
+        <h1>📘 My 1st Year Subjects - 2022</h1>
+        <p class="muted">The foundation year — learning the basics of computing and problem solving.</p>
+        <div class="progress-bar">
+          <div class="progress-fill progress-30"></div>
+        </div>
+        <p class="muted">Status: ✅ Passed</p>
+        <button class="show-btn" onclick="toggleSubjects(this)">Show Subjects</button>
+      </div>
+    </section>
+
+    <section aria-live="polite" class="subjects-container" style="display:none;">
+      <div class="grid">
+        <article class="card subject-card">
+          <h3>CC 101</h3>
+          <p class="muted">Introduction to Computing</p>
+        </article>
+        <article class="card subject-card">
+          <h3>PLF 101</h3>
+          <p class="muted">Program Logic Formulation</p>
+        </article>
+        <article class="card subject-card">
+          <h3>GEC 5</h3>
+          <p class="muted">Purposive Communication</p>
+        </article>
+        <article class="card subject-card">
+          <h3>GEC 3A</h3>
+          <p class="muted">The Contemporary World</p>
+        </article>
+         <article class="card subject-card">
+          <h3>GEE 1</h3>
+          <p class="muted">Environmemtal Science</p>
+        </article>
+        <article class="card subject-card">
+          <h3>GEC 4</h3>
+          <p class="muted">Mathematics in the Modern World</p>    
+        </article>
+      </div>
+    </section>
+
+    <section class="hero card">
+      <div class="space-y">
+        <h1>💻 My 2nd Year Subjects - 2023</h1>
+        <p class="muted">Getting deeper into programming, data handling, and system fundamentals.</p>
+        <div class="progress-bar">
+          <div class="progress-fill progress-45"></div>
+        </div>
+        <p class="muted">Status: ✅ Passed</p>
+        <button class="show-btn" onclick="toggleSubjects(this)">Show Subjects</button>
+      </div>
+    </section>
+
+    <section aria-live="polite" class="subjects-container" style="display:none;">
+      <div class="grid">
+        <article class="card subject-card">
+          <h3>CC 104</h3>
+          <p class="muted">Data Structures and Algorithms</p>      
+        </article>
+        <article class="card subject-card">
+          <h3>SDF 104</h3>
+          <p class="muted">Object-Oriented Programming</p>     
+        </article>
+        <article class="card subject-card">
+          <h3>DS 101</h3>
+          <p class="muted">Discrete Structures I</p>     
+        </article>
+        <article class="card subject-card">
+          <h3>CC 103</h3>
+          <p class="muted">Computer Programming II</p>     
+        </article>
+        <article class="card subject-card">
+          <h3>CSE 1</h3>
+          <p class="muted">CS Elective 1</p>     
+        </article>
+      </div>
+    </section>
+
+    <section class="hero card">
+      <div class="space-y">
+        <h1>🧠 My 3rd Year Subjects - 2024</h1>
+        <p class="muted">Advanced computing courses focusing on real-world applications.</p>
+        <div class="progress-bar">
+          <div class="progress-fill progress-55"></div>
+        </div>
+        <p class="muted">Status: ✅ Passed</p>
+        <button class="show-btn" onclick="toggleSubjects(this)">Show Subjects</button>
+      </div>
+    </section>
+
+    <section aria-live="polite" class="subjects-container" style="display:none;">
+      <div class="grid">
+        <article class="card subject-card">
+          <h3>CC 105</h3>
+          <p class="muted">Information Management</p>
+          
+        </article>
+        <article class="card subject-card">
+          <h3>SE 101</h3>
+          <p class="muted">Software Engineering I</p>
+          
+        </article>
+        <article class="card subject-card">
+          <h3>AL 101</h3>
+          <p class="muted">Algorithms and Complexity</p>
+         
+        </article>
+        <article class="card subject-card">
+          <h3>CSE 2</h3>
+          <p class="muted">CS Elective II</p>
+          
+        </article>
+      </div>
+    </section>
+
+    <section class="hero card">
+      <div class="space-y">
+        <h1>🎓 My 4th Year Subjects - 2025</h1>
+        <p class="muted">Final year — industry preparation, research, and project completion.</p>
+        <div class="progress-bar">
+          <div class="progress-fill progress-70"></div>
+        </div>
+        <p class="muted">Status: 📘 Ongoing</p>
+        <button class="show-btn" onclick="toggleSubjects(this)">Show Subjects</button>
+      </div>
+    </section>
+
+    <section aria-live="polite" class="subjects-container" style="display:none;">
+      <div class="grid">
+        <article class="card subject-card">
+          <h3>SP 101</h3>
+          <p class="muted">Social Issues and Professional Practice</p>
+        </article>
+        <article class="card subject-card">
+          <h3>AR 101</h3>
+          <p class="muted">Architecture and Organization</p>
+        </article>
+        <article class="card subject-card">
+          <h3>AL 102</h3>
+          <p class="muted">Automata Theory and Formal Language</p>
+        </article>
+        <article class="card subject-card">
+          <h3>HCI 101</h3>
+          <p class="muted">Introduction to Human Computer Interaction</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer role="contentinfo">
+    <div class="footer-inner">
+      <p>© 2026 BSCS Journey • Built with HCI principles • 
+        <a href="#main" class="btn back-to-top">Back to top ↑</a>
+      </p>
+    </div>
+  </footer>
+
+  <button class="floating-btn" onclick="alert('Got questions about a subject? Let\'s chat!')">💬</button>
+
+  <script src="script.js"></script>
+
+  <script>
+    window.addEventListener('load', () => {
+      document.querySelectorAll('.card.subject-card').forEach((card, index) => {
+        card.style.animationDelay = `${index * 0.1}s`;
+        card.style.animation = 'fadeInUp 0.6s ease forwards';
+      });
+    });
+
+    function toggleSubjects(button) {
+  const container = button.closest('section').nextElementSibling;
+  if (!container) return;
+
+  if (container.style.display === "none" || container.style.display === "") {
+    container.style.display = "block"; 
+    button.textContent = "Hide Subjects";
+  } else {
+    container.style.display = "none";
+    button.textContent = "Show Subjects";
+  }
+}
+
+  </script>
+</body>
+</html>

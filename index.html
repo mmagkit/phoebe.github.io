@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" /> 
+  <title>MY BSCS JOURNEY</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header role="banner">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div> 
+        <a href="index.html" aria-label="MY PERSONAL WEBSITE">MY BSCS JOURNEY</a>
+      </div>
+      <button class="menu-btn" aria-controls="primary-nav" aria-expanded="false">☰ Menu</button>
+      <nav aria-label="Primary">
+        <div id="primary-nav" class="nav-links">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="subjects.html">Subjects</a>
+          <a href="about.html">About</a>
+          <a href="skills.html">Skills</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1" class="container">
+    <section class="hero card">
+      <div class="space-y">
+        <h1> MY COMPUTER SCIENCE JOURNEY</h1>
+        <p class="muted">Hi! I'm a BSCS Student and Welcome to my Website. Explore my path through code, challenges, and growth!</p>
+        <div class="space-y">
+          <a class="btn" href="subjects.html">Browse Subjects</a>
+          <a class="btn" href="#timeline">View Timeline</a> 
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill progress-75"></div>
+        </div>
+        <p class="muted">Degree Progress: 75% Complete</p>
+      </div>
+    </section>
+
+    <section id="timeline" class="timeline">
+      <h2>My Journey Milestones</h2>
+      <div class="timeline-item">
+        <span class="icon">🎓</span>
+        <div>
+          <h3>Started BSCS</h3>
+          <p>Embarked on my computer science adventure in 2022.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <span class="icon">💻</span>
+        <div>
+          <h3>First Coding Project</h3>
+          <p>Built my first website and fell in love with web development.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <span class="icon">🎯</span>
+        <div>
+          <h3>Future Goals</h3>
+          <p>Yes! I'm willing to learn and explore more in coding, I want to create projects that actually make a difference in people's lives. Can't wait to see where this journey takes me!</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card fun-fact-card">
+      <h2>Fun Fact</h2>
+      <p id="fun-fact">"The first computer bug was an actual bug - a moth stuck in a relay!"</p>
+      <button class="btn" onclick="changeFact()">New Fact</button>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="footer-inner">
+      <p>© 2025 BSCS • Built with HCI principles • 
+        <a href="#main" class="btn back-to-top">Back to top ↑</a>
+      </p>
+      <div>
+        <a href="#" aria-label="Facebook">📘</a>
+        <a href="#" aria-label="Twitter">🐦</a>
+        <a href="#" aria-label="GitHub">🐙</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="floating-btn" onclick="alert('Thanks for visiting!')">💬</button>
+
+  <script src="script.js"></script>
+  <script>
+    function changeFact() {
+      const facts = [
+        "The first computer bug was an actual bug - a moth stuck in a relay!",
+        "There are more possible games of chess than atoms in the observable universe.",
+        "The term 'debugging' comes from Admiral Grace Hopper finding that moth.",
+        "Your “emoji” has math roots",
+        "Computers can dream in zeros and ones"
+      ];
+      document.getElementById('fun-fact').textContent = facts[Math.floor(Math.random() * facts.length)];
+    }
+  </script>
+</body>
+</html>

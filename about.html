@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" /> 
+  <title>My BSCS Journey - About</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header role="banner">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">👩‍💻</div> 
+        <a href="index.html" aria-label="MY BSCS JOURNEY">MY BSCS JOURNEY</a>
+      </div>
+      <button class="menu-btn" aria-controls="primary-nav" aria-expanded="false">☰ Menu</button>
+      <nav aria-label="Primary">
+        <div id="primary-nav" class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="subjects.html">Subjects</a>
+          <a href="about.html" aria-current="page">About</a>
+          <a href="skills.html">Skills</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1" class="container">
+    <section class="hero card">
+      <div class="space-y">
+        <h1>👩‍💻 About Me</h1>
+        <p class="muted">Get to know more about my CS journey!</p>
+        <div class="progress-bar">
+          <div class="progress-fill progress-80"></div>
+        </div>
+        <p class="muted">Journey Progress: 80% (Ooooops! Almost there!)</p>
+      </div>
+    </section>
+
+    <section class="card about-section space-y">
+      <h2>Who Am I?</h2>
+      <p>
+        Hi! My name is <strong>Phoebe</strong>, and I'm currently a 4th year Computer Science student.
+        I created this website to document my learning journey, share the subjects I'm taking, 
+        and track my progress as I grow in the field of technology.
+      </p>
+    </section>
+
+    <section class="card about-section space-y">
+      <h2>My Goals</h2>
+      <ul class="space-y">
+        <li>To strengthen my knowledge in programming and computer systems.</li>
+        <li>To apply HCI principles in my personal and academic projects.</li>
+        <li>To prepare myself for a successful career in the tech industry.</li>
+      </ul>
+    </section>
+
+    <section class="card about-section space-y">
+      <h2>Fun Facts</h2>
+      <p>
+        <br>I enjoy exploring new programming languages but I'm not that good in coding.<br>
+       <br>I'm not good in creating UI/UX designs and experimenting with web projects but I'm willing to learn.<br>
+        <br>My favorite subjects so far are Programming and Computer Organization. (EME)<br>
+      </p>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="footer-inner">
+      <p>© 2025 My BSCS Journey • Built with HCI principles • 
+        <a href="#main" class="btn back-to-top">Back to top ↑</a>
+      </p>
+    </div>
+  </footer>
+
+  <button class="floating-btn" onclick="alert('Thanks for learning about me!')">💬</button>
+
+  <script src="script.js"></script>
+  <script>
+    
+    window.addEventListener('load', () => {
+      const sections = document.querySelectorAll('.about-section');
+      sections.forEach((section, index) => {
+        section.style.animationDelay = `${index * 0.2}s`;
+        section.style.animation = 'fadeInUp 0.6s ease forwards';
+      });
+    });
+  </script>
+</body>
+</html>
